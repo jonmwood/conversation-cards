@@ -6,6 +6,15 @@
     <meta name="description" content="Conversation flash cards to spark meaningful conversations with kids, family, friends, and partners." />
     <title>Converse: Conversation Cards</title>
 
+    <!-- Redirect the old GitHub Pages host to the custom domain. Hostname-guarded
+         so it only fires on github.io, never on converse.thelongview.tv (both
+         hosts build from this same repo). -->
+    <script>
+      if (location.hostname === "jonmwood.github.io") {
+        location.replace("https://converse.thelongview.tv/");
+      }
+    </script>
+
     <!-- Open Graph / link unfurl metadata (Slack, iMessage, Discord, etc.) -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Converse: Conversation Cards" />
