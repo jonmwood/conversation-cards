@@ -1,9 +1,9 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// base must match the repo name so assets resolve correctly on GitHub Pages
-// (served from https://<user>.github.io/Converse/)
+// Relative base so assets resolve on any host/path: the GitHub Pages subpath
+// (jonmwood.github.io/Converse/) and the custom domain (converse.thelongview.tv).
 export default defineConfig({
   plugins: [react()],
-  base: "/Converse/",
+  base: "./",
 });
